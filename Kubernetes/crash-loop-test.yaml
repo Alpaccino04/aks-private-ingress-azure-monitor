@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: crash-loop-test
+  namespace: default
+spec:
+  containers:
+  - name: crash-loop
+    image: busybox
+    command: ["sh", "-c", "exit 1"]
+  restartPolicy: Always
