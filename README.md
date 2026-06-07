@@ -281,7 +281,7 @@ KubePodInventory
 | summarize AggregatedValue = max(PodRestartCount) by bin(TimeGenerated, 5m)
 ```
 
-<!-- INSERT SCREENSHOT: screenshots/07-alert-fired.png -->
+
 > ![Alert fired in Azure Monitor](screenshots/07-alert-fired.png)
 
 Clean up the crash loop pod after confirming the alert fires:
